@@ -1,0 +1,165 @@
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Student Details</title>
+</head>
+
+<body>
+
+    <h1>Details Page of student {{std[1]}}</h1>
+
+    <div class="card">
+
+        <img src="{{std[6]}}" alt="" height="180px">
+
+        <h2>Name : {{std[1]}}</h2>
+
+        <p>Age : {{std[2]}}</p>
+
+        <p>Gender : {{std[3]}}</p>
+
+        <p>marks : {{std[4]}}</p>
+
+        <p>marks : {{std[4]}}</p>
+
+        <p>course : {{std[5]}}</p>
+
+        {% if std[7] %}
+            <p style="background-color: green;">present</p>
+        {% else %}
+            <p style="background-color: rgb(249, 35, 16);">absent</p>
+        {% endif %}
+
+        <a href="/">Home</a>
+
+    </div>
+
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Student Details</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            padding: 40px;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #dbeafe, #e9d5ff);
+        }
+
+        h1 {
+            text-align: center;
+            color: #1e3a8a;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            width: 350px;
+            margin: auto;
+            padding: 25px;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        .card img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #2563eb;
+            margin-bottom: 15px;
+        }
+
+        .card h2 {
+            color: #2563eb;
+            font-size: 24px;
+        }
+
+        .card p {
+            background-color: #eff6ff;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 8px;
+            color: #333;
+            text-align: left;
+        }
+
+        .card p:hover {
+            background-color: #bfdbfe;
+        }
+
+        .home-btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 30px;
+            background-color: #2563eb;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .home-btn:hover {
+            background-color: #1e40af;
+            transform: scale(1.05);
+        }
+
+        .present {
+            background-color: #bbf7d0 !important;
+            color: #166534 !important;
+            font-weight: bold;
+        }
+
+        .absent {
+            background-color: #fecaca !important;
+            color: #991b1b !important;
+            font-weight: bold;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Details</h1>
+
+    <div class="card">
+
+        <img src="{{std[6]}}" alt="Student Image">
+
+        <h2>{{std[1]}}</h2>
+
+        <p>Age : {{std[2]}}</p>
+
+        <p>Gender : {{std[3]}}</p>
+
+        <p>Marks : {{std[4]}}</p>
+
+        <p>Course : {{std[5]}}</p>
+
+        {% if std[7] %}
+            <p class="present">Present</p>
+        {% else %}
+            <p class="absent">Absent</p>
+        {% endif %}
+
+        <a href="/" class="home-btn">Home</a>
+
+    </div>
+
+</body>
+</html>

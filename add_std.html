@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Student</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff3cd;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+        }
+
+        .container {
+            width: 450px;
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+
+        h2 {
+            text-align: center;
+            color: #8a6500;
+            background-color: #ffdb58;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            color: #6b5200;
+            font-weight: bold;
+            margin-bottom: 7px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e5c65a;
+            border-radius: 7px;
+            margin-bottom: 18px;
+            font-size: 15px;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        input:focus, select:focus {
+            border-color: #c49a00;
+            box-shadow: 0 0 7px rgba(196,154,0,0.3);
+        }
+
+        button {
+            width: 100%;
+            padding: 13px;
+            background-color: #d4a900;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #8a6500;
+            transform: translateY(-2px);
+        }
+
+        .container:hover {
+            box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+        }
+
+        .back-btn {
+        display: block;
+        text-align: center;
+        text-decoration: none;
+        margin-top: 12px;
+        padding: 13px;
+        background-color: #fff0b3;
+        color: #795900;
+        border: 2px solid #d4a900;
+        border-radius: 8px;
+        font-size: 16px;
+        font-weight: bold;
+        transition: 0.3s;
+         }
+
+        .back-btn:hover {
+         background-color: #d4a900;
+        color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Add New Student</h2>
+
+        <form action="/students/add" method="POST">
+
+            <label for="name">Name:</label>
+            <input type="text" name="name" id="name" required>
+
+            <label for="age">Age:</label>
+            <input type="number" name="age" id="age" required>
+
+            <label for="gender">Gender:</label>
+            <select name="gender" id="gender">
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label for="marks">Marks:</label>
+            <input type="number" name="marks" id="marks" required>
+
+            <label for="course">Course:</label>
+            <input type="text" name="course" id="course" required>
+
+            <label for="image">Image URL:</label>
+            <input type="text" name="image" id="image">
+
+            <label for="status">Attendance:</label>
+            <select name="status" id="status">
+                <option value="1">Present</option>
+                <option value="0">Absent</option>
+            </select>
+
+            <button type="submit">Add Student</button>
+            <a href="/" class="back-btn">Go Back</a>
+        </form>
+
+    </div>
+
+</body>
+</html>
